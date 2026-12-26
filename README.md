@@ -21,4 +21,4 @@ I'm building practical projects, learning from experience, and growing one step 
 
 ---
 
-<p align="center"><em>Learn · Build · Grow</em></p>
+<p align="center"><em>Dream · Build · Lead</em></p>

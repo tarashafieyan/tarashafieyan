@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Tara Shafieyan — Junior Software Developer" width="100%" />
+  <img src="./assets/banner.svg"
+       width="100%"
+       alt="Tara Shafieyan — Junior Software Developer"/>
 </p>
 
 ## About Me
@@ -8,8 +10,8 @@ I'm Tara, a junior software developer at the beginning of my professional journe
 
 ## Currently Learning
 
-![C#](https://img.shields.io/badge/C%23-44345D?style=flat-square&logo=dotnet&logoColor=white)
-![Backend Development](https://img.shields.io/badge/Backend_Development-29263B?style=flat-square)
+![C#](https://img.shields.io/badge/C%23-800B24?style=flat-square&logo=dotnet&logoColor=FAF3F0)
+![Backend Development](https://img.shields.io/badge/Backend%20Development-510E20?style=flat-square)
 
 - Strengthening my programming foundations
 - Exploring backend development through practical projects
@@ -21,4 +23,6 @@ I'm building practical projects, learning from experience, and growing one step 
 
 ---
 
-<p align="center"><em>Dream · Build · Lead</em></p>
+<p align="center">
+  <i>Dream · Build · Lead</i>
+</p>

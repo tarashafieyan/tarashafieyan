@@ -1,9 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
-<title id="title">Hi, I'm Tara</title><desc id="desc">Junior Software Developer exploring C# and backend development.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#161321"/><stop offset="1" stop-color="#44345d"/></linearGradient></defs>
-<rect width="900" height="300" rx="18" fill="url(#bg)"/>
-<circle cx="805" cy="20" r="165" fill="#8b7eb8" opacity=".08"/><circle cx="805" cy="20" r="125" fill="none" stroke="#8b7eb8" opacity=".25"/>
-<g font-family="Arial, sans-serif"><text x="45" y="60" font-size="15" letter-spacing="5" fill="#c6b7e5">LEARN · BUILD · GROW</text><text x="45" y="130" font-size="52" font-weight="700" fill="#f7f5f2">Hi, I'm <tspan fill="#d9b8fa">Tara.</tspan></text><text x="47" y="175" font-size="27" fill="#e1d8ef">Junior Software Developer</text><text x="47" y="214" font-size="18" fill="#c4b8d5">Exploring C# and backend development.</text></g>
-<path d="M47 258 H180" stroke="#8b7eb8" stroke-width="3"/>
-<rect x="665" y="103" width="170" height="110" rx="9" fill="#171421" stroke="#aa8dcc" stroke-width="3"/><path d="M647 217 H853 L869 232 H631 Z" fill="#8b7eb8"/><text x="750" y="175" text-anchor="middle" font-family="monospace" font-size="43" fill="#d9d2ec">&lt;/&gt;</text>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="300"
+     viewBox="0 0 1000 300"
+     preserveAspectRatio="xMidYMid meet">
+
+  <defs>
+    <linearGradient id="bg"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111113"/>
+      <stop offset="65%" stop-color="#211217"/>
+      <stop offset="100%" stop-color="#510E20"/>
+    </linearGradient>
+
+    <clipPath id="clip">
+      <rect width="1000" height="300" rx="15"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+
+    <rect width="1000" height="300" fill="url(#bg)"/>
+
+    <g fill="none" stroke="#B73A56" opacity=".25">
+      <circle cx="970" cy="0" r="155"/>
+      <circle cx="970" cy="0" r="200"/>
+      <circle cx="970" cy="0" r="245"/>
+    </g>
+
+    <rect x="48" y="40"
+          width="4" height="218"
+          rx="2" fill="#A92847"/>
+
+    <text x="75" y="60"
+          font-family="Arial, sans-serif"
+          font-size="16"
+          letter-spacing="4"
+          fill="#E4A8B6">DREAM · BUILD · LEAD</text>
+
+    <text x="72" y="130"
+          font-family="Georgia, serif"
+          font-size="55"
+          fill="#FAF3F0">Tara <tspan fill="#D15B76">Shafieyan</tspan></text>
+
+    <text x="76" y="180"
+          font-family="Arial, sans-serif"
+          font-size="27"
+          fill="#FAF3F0">Junior Software Developer</text>
+
+    <text x="76" y="218"
+          font-family="Arial, sans-serif"
+          font-size="21"
+          fill="#C5B3B7">Exploring C# and backend development.</text>
+
+    <rect x="760" y="95"
+          width="170" height="112"
+          rx="8"
+          fill="#151114"
+          stroke="#D15B76"
+          stroke-width="2"/>
+
+    <path d="M760 213 H930 L955 230 H735 Z"
+          fill="#94334C"/>
+
+    <text x="845" y="168"
+          font-family="monospace"
+          font-size="48"
+          text-anchor="middle"
+          fill="#FAF3F0">&lt;/&gt;</text>
+
+  </g>
 </svg>

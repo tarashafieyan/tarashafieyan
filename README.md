@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg"
+  <img src="./assets/banner.svg?v=2"
        width="100%"
        alt="Tara Shafieyan — Junior Software Developer"/>
 </p>

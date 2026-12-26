@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="./assets/banner.svg?v=2"
+  <img src="./assets/banner-v2.svg"
        width="100%"
-       alt="Tara Shafieyan — Junior Software Developer"/>
+       alt="Tara Shafieyan"/>
 </p>
 
 ## About Me

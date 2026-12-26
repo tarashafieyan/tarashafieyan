@@ -1,10 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1000" height="300"
+     width="1000"
+     height="300"
      viewBox="0 0 1000 300"
-     preserveAspectRatio="xMidYMid meet">
+     preserveAspectRatio="xMidYMid meet"
+     role="img"
+     aria-labelledby="title description">
+
+  <title id="title">Tara Shafieyan</title>
+  <desc id="description">
+    Junior Software Developer — Dream, Build, Lead
+  </desc>
 
   <defs>
-    <linearGradient id="bg"
+    <linearGradient id="background"
                     x1="0%" y1="0%"
                     x2="100%" y2="100%">
       <stop offset="0%" stop-color="#111113"/>
@@ -12,46 +20,65 @@
       <stop offset="100%" stop-color="#510E20"/>
     </linearGradient>
 
-    <clipPath id="clip">
+    <clipPath id="bannerClip">
       <rect width="1000" height="300" rx="15"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#clip)">
+  <g clip-path="url(#bannerClip)">
 
-    <rect width="1000" height="300" fill="url(#bg)"/>
+    <!-- Background -->
+    <rect width="1000"
+          height="300"
+          fill="url(#background)"/>
 
-    <g fill="none" stroke="#B73A56" opacity=".25">
+    <!-- Decorative circles -->
+    <g fill="none"
+       stroke="#B73A56"
+       stroke-width="1"
+       opacity="0.25">
       <circle cx="970" cy="0" r="155"/>
       <circle cx="970" cy="0" r="200"/>
       <circle cx="970" cy="0" r="245"/>
     </g>
 
+    <!-- Burgundy accent -->
     <rect x="48" y="40"
           width="4" height="218"
           rx="2" fill="#A92847"/>
 
+    <!-- Personal slogan -->
     <text x="75" y="60"
           font-family="Arial, sans-serif"
           font-size="16"
           letter-spacing="4"
-          fill="#E4A8B6">DREAM · BUILD · LEAD</text>
+          fill="#E4A8B6">
+      DREAM · BUILD · LEAD
+    </text>
 
+    <!-- Full name -->
     <text x="72" y="130"
-          font-family="Georgia, serif"
+          font-family="Georgia, Times New Roman, serif"
           font-size="55"
           fill="#FAF3F0">Tara <tspan fill="#D15B76">Shafieyan</tspan></text>
 
+    <!-- Professional title -->
     <text x="76" y="180"
           font-family="Arial, sans-serif"
           font-size="27"
-          fill="#FAF3F0">Junior Software Developer</text>
+          fill="#FAF3F0">
+      Junior Software Developer
+    </text>
 
+    <!-- Professional description -->
     <text x="76" y="218"
           font-family="Arial, sans-serif"
           font-size="21"
-          fill="#C5B3B7">Exploring C# and backend development.</text>
+          fill="#C5B3B7">
+      Exploring C# and backend development.
+    </text>
 
+    <!-- Laptop screen -->
     <rect x="760" y="95"
           width="170" height="112"
           rx="8"
@@ -59,9 +86,11 @@
           stroke="#D15B76"
           stroke-width="2"/>
 
+    <!-- Laptop base -->
     <path d="M760 213 H930 L955 230 H735 Z"
           fill="#94334C"/>
 
+    <!-- Code symbol -->
     <text x="845" y="168"
           font-family="monospace"
           font-size="48"
